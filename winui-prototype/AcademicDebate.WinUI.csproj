@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <RootNamespace>AcademicDebate.WinUI</RootNamespace>
+    <AssemblyName>AcademicDebate.WinUI</AssemblyName>
+    <Version>0.10.14</Version>
+    <AssemblyVersion>0.10.14.0</AssemblyVersion>
+    <FileVersion>0.10.14.0</FileVersion>
+    <Product>论室 · 学术 AI 讨论</Product>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app-icon.ico</ApplicationIcon>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <EnableCoreMrtTooling>false</EnableCoreMrtTooling>
+    <AppxGeneratePriEnabled>false</AppxGeneratePriEnabled>
+    <AppxGetPackagePropertiesEnabled>false</AppxGetPackagePropertiesEnabled>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.6.250205002" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="$(IntermediateOutputPath)App.xbf" TargetPath="App.xbf" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(IntermediateOutputPath)MainWindow.xbf" TargetPath="MainWindow.xbf" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
